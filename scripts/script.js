@@ -15,20 +15,20 @@ const gerarTabuada = () => {
     elementResult.innerHTML = "";
 
     if (elementInputNumber.value === "" || elementInputInicio.value === "" || elementInputFinal.value === ""){
-        elementResult.textContent = "Informe o número da tabuada, o inicio e o final."
+        elementResult.innerHTML = "<p>Informe o número da tabuada, o inicio e o final.</p>"
         return;
     }
 
     if (elementInputAdicao.checked === false && elementInputSubtracao.checked === false &&
         elementInputMultiplicacao.checked === false && elementInputDivisao.checked === false)
         {
-            elementResult.textContent = "Informe ao menos uma operação.";
+            elementResult.innerHTML = "<p>Informe ao menos uma operação.</p>";
             return;
     }
 
     let cont = inicio;
     if (elementInputAdicao.checked === true) {
-        elementResult.innerHTML += `<p>Tabuada de Adição do número ${numero} - De ${inicio} até ${final}</p>`;
+        elementResult.innerHTML += `<p>Tabuada de Adição do número ${numero} - de ${inicio} até ${final}.</p>`;
         while (cont <= final) {
             const resultado = numero + cont;
             const tabuada = `<p>${numero} + ${cont} = ${resultado}</p>`;
@@ -38,7 +38,7 @@ const gerarTabuada = () => {
         cont = inicio;
     }
     if (elementInputSubtracao.checked === true) {
-        elementResult.innerHTML += `<p>Tabuada de Subtração do número ${numero} - De ${inicio} até ${final}</p>`;
+        elementResult.innerHTML += `<p>Tabuada de Subtração do número ${numero} - de ${inicio} até ${final}.</p>`;
         while (cont <= final) {
             const resultado = cont - numero;
             const tabuada = `<p>${cont} - ${numero} = ${resultado}</p>`;
@@ -48,7 +48,7 @@ const gerarTabuada = () => {
         cont = inicio;
     }
     if (elementInputMultiplicacao.checked === true) {
-        elementResult.innerHTML += `<p>Tabuada de Multiplicação do número ${numero} - De ${inicio} até ${final}</p>`;
+        elementResult.innerHTML += `<p>Tabuada de Multiplicação do número ${numero} - de ${inicio} até ${final}.</p>`;
         while (cont <= final) {
             const resultado = numero * cont;
             const tabuada = `<p>${numero} x ${cont} = ${resultado}</p>`;
@@ -62,7 +62,7 @@ const gerarTabuada = () => {
             elementResult.innerHTML += `<p>A tabuada de divisão não pode ser gerada, pois não existe tabuada de divisão por zero. Tente outro número.</p>`;
             return;
         } else {
-            elementResult.innerHTML += `<p>Tabuada de Divisão do número ${numero} - De ${inicio} até ${final}</p>`;
+            elementResult.innerHTML += `<p>Tabuada de Divisão do número ${numero} - de ${inicio} até ${final}.</p>`;
             while (cont <= final) {
                 const resultado = cont / numero;
                 const tabuada = `<p>${cont} / ${numero} = ${resultado}</p>`;

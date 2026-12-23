@@ -5,7 +5,7 @@
 }
 
 body {
-    background-color:rgb(2, 25, 32);
+    background-color:rgb(10, 93, 107);
     color:white;
     padding:10px;
     font-family: "Nunito", sans-serif;
@@ -29,15 +29,9 @@ section {
     margin:auto;
     width:100%;
     height:auto;
-    background-color:rgb(3, 35, 46);
-    border-radius:10px;
-    padding:30px;
-}
-
-body p {
-    font-size:1rem;
-    text-align: center;
-    margin-top:20px;
+    background-color:rgb(9, 69, 80);
+    border-radius:5px;
+    padding:35px;
 }
 
 #box-numbers {
@@ -45,9 +39,14 @@ body p {
 }
 
 #box-numbers input {
-    margin-bottom:20px;
-    width:80px;
-    height:20px;
+    margin-bottom:25px;
+    height:30px;
+    width:105px;
+    padding:3px;
+}
+
+#box-numbers #number {
+    width:200px;
 }
 
 .section #box-numbers {
@@ -65,7 +64,7 @@ body p {
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
-    margin-bottom:20px;
+    margin-bottom:25px;
 }
 
 #box-operacoes label {
@@ -79,7 +78,7 @@ body p {
 }
 
 #btn-gerar {
-    background-color:rgb(8, 25, 31);
+    background-color:rgb(10, 93, 107);
     color:white;
     border-radius:5px;
     padding-top:10px;
@@ -90,9 +89,23 @@ body p {
     cursor:pointer;
 }
 
+body #instru {
+    background-color:rgb(9, 69, 80);
+    border-radius:7px;
+    padding:20px;
+    font-size:1rem;
+    text-align: center;
+    margin-top:20px;
+}
+
+#instru span {
+    color:rgb(247, 222, 111);
+}
+
 #result {
     font-size:1rem;
     text-align: center;
+    padding-top:20px;
 }
 
 #result span {
@@ -101,11 +114,12 @@ body p {
 }
 
 #result p {
-    font-size:1.5rem;
+    font-size:1.2rem;
     margin-top:5px;
 }
 
 footer {
     text-align: center;
-    padding:20px;
+    padding:30px;
+    font-size:0.8rem;
 }
