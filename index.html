@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Tabuadas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+    <script defer src="scripts/script.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Tabuada Interativa</h1>
+    </header>
+    <section>
+        <div id="box-numbers">
+            <label for="number">Número: <input type="number" id="number" min="0"></label>
+            <br>
+            <label for="number">De: <input type="number" id="inicio" min="0"></label>
+            <label for="final">Até: <input type="number" id="final" min="0"></label>
+        </div>
+        <label id="box-operacoes" for="operacao">
+            <label><input type="checkbox" name="operacao" id="adicao">Adição</label>
+            <label><input type="checkbox" name="operacao" id="subtracao">Subtração</label>
+            <label><input type="checkbox" name="operacao" id="multiplicacao">Multiplicação</label>
+            <label><input type="checkbox" name="operacao" id="divisao">Divisão</label>
+        </label>
+        <button id="btn-gerar">Gerar Tabuada</button>
+        <div id="result"></div>
+    </section>
+    <p>Adicione o número da tabuada(valor base), o limite inicial e o limite final (intervalo) e clique em gerar tabuada.</p>
+    <footer>        
+        <p>&copy; Copyright 2027 José Júnior Desenvovledor.</p>
+    </footer>
+</body>
+</html>
