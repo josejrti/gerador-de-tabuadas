@@ -1,37 +1,48 @@
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
 * {
-    margin:0;
-    padding:0;
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
 body {
-    background-color:rgb(10, 93, 107);
-    color:white;
-    padding:10px;
+    background-color: rgb(27, 27, 27);
+    color: white;
+    padding: 10px;
     font-family: "Nunito", sans-serif;
 }
 
 header {
-    padding:30px;
+    padding: 30px;
     text-align: center;
 }
 
 header h1 {
-    font-size:1rem;
+    font-size: 1rem;
     letter-spacing: 2px;
     text-transform: uppercase;
 }
 
 section {
-    display:flex;
+    display: flex;
     flex-direction: column;
     align-items: center;
-    margin:auto;
-    width:100%;
-    height:auto;
-    background-color:rgb(9, 69, 80);
-    border-radius:5px;
-    padding:35px;
+    margin: auto;
+    width: 100%;
+    height: auto;
+    background-color: rgb(32, 32, 32);
+    border-radius: 5px;
+    padding: 35px;
 }
 
 #box-numbers {
@@ -39,14 +50,18 @@ section {
 }
 
 #box-numbers input {
-    margin-bottom:25px;
-    height:30px;
-    width:105px;
-    padding:3px;
+    margin-bottom: 25px;
+    height: 30px;
+    width: 105px;
+    padding: 3px;
+    background-color: rgb(19, 19, 19);
+    border: none;
+    border-radius: 5px;
+    color: white;
 }
 
 #box-numbers #number {
-    width:200px;
+    width: 200px;
 }
 
 .section #box-numbers {
@@ -55,7 +70,7 @@ section {
 }
 
 #box-numbers label {
-    font-size:1rem;
+    font-size: 1rem;
     text-transform: uppercase;
 }
 
@@ -64,62 +79,83 @@ section {
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
-    margin-bottom:25px;
+    margin-bottom: 25px;
 }
 
 #box-operacoes label {
     text-transform: uppercase;
-    font-size:1rem;
+    font-size: 1rem;
 }
 
-#adicao, #subtracao, #multiplicacao, #divisao {
-    margin-right:2px;
-    margin-left:20px;
+#adicao,
+#subtracao,
+#multiplicacao,
+#divisao {
+    margin-right: 5px;
+    margin-left: 20px;
 }
 
 #btn-gerar {
-    background-color:rgb(10, 93, 107);
-    color:white;
-    border-radius:5px;
-    padding-top:10px;
-    padding-bottom:10px;
-    padding-left:20px;
-    padding-right:20px;
-    border:none;
-    cursor:pointer;
+    background-color: rgb(19, 19, 19);
+    color: white;
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border: none;
+    cursor: pointer;
 }
 
 body #instru {
-    background-color:rgb(9, 69, 80);
-    border-radius:7px;
-    padding:20px;
-    font-size:1rem;
-    text-align: center;
-    margin-top:20px;
+    background-color: rgb(32, 32, 32);
+    border-radius: 7px;
+    padding: 20px;
+    font-size: 1rem;
+    text-align: left;
+    margin-top: 20px;
 }
 
 #instru span {
-    color:rgb(247, 222, 111);
+    color: rgb(247, 222, 111);
 }
 
 #result {
-    font-size:1rem;
     text-align: center;
-    padding-top:20px;
-}
-
-#result span {
-    font-size:0.9rem;
-    text-transform: uppercase;
 }
 
 #result p {
-    font-size:1.2rem;
-    margin-top:5px;
+    font-size: 1.2rem;
+    margin-top: 5px;
+}
+
+#result #title-tab {
+    font-size: 1rem;
+    padding-top: 10px;
+}
+
+#result #error {
+    font-size: 1rem;
+    padding-top: 10px;
 }
 
 footer {
     text-align: center;
-    padding:30px;
-    font-size:0.8rem;
+    padding: 30px;
+    font-size: 0.8rem;
+}
+
+@media (max-width: 600px) {
+    #adicao,
+    #subtracao,
+    #multiplicacao,
+    #divisao {
+        margin-bottom: 10px;
+    }
+    #result #title-tab {
+        font-size: 0.8rem;
+        padding-top: 10px;
+    }
+
+
 }
