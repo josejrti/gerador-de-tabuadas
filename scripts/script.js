@@ -59,7 +59,7 @@ const gerarTabuada = () => {
     }
     if (elementInputDivisao.checked === true) {
         if (numero === 0) {
-            elementResult.innerHTML += `<p>A tabuada de divisão não pode ser gerada, pois não existe tabuada de divisão por zero. Tente outro número.</p>`;
+            elementResult.innerHTML += `<p id="error">A tabuada de divisão não pode ser gerada, pois não existe tabuada de divisão por zero. Tente outro número.</p>`;
             return;
         } else {
             elementResult.innerHTML += `<p id="title-tab">Tabuada de Divisão do ${numero} | ${inicio} até ${final}.</p>`;
